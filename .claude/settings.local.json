@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Command *)",
+      "PowerShell(C:\\\\Python310\\\\python.exe -m pip install -r \"C:\\\\Users\\\\dranz\\\\Desktop\\\\neo-quant-app\\\\proxy\\\\requirements.txt\" 2>&1)",
+      "PowerShell(C:\\\\Python310\\\\python.exe -m venv \"C:\\\\Users\\\\dranz\\\\Desktop\\\\neo-quant-app\\\\proxy\\\\venv\" 2>&1)"
+    ]
+  }
+}

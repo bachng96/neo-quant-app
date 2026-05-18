@@ -1,0 +1,15 @@
+[Unit]
+Description=NeoQuant FastAPI Proxy
+After=network.target
+
+[Service]
+Type=simple
+User=neoquant
+WorkingDirectory=/home/neoquant/neoquant/proxy
+ExecStart=/home/neoquant/.local/bin/uvicorn main:app --host 127.0.0.1 --port 8000 --workers 2
+Restart=always
+RestartSec=5
+Environment=PYTHONPATH=/home/neoquant/neoquant/proxy
+
+[Install]
+WantedBy=multi-user.target
